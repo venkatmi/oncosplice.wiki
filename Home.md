@@ -1,1 +1,1 @@
-Welcome to the oncosplice wiki!![](https://www.dropbox.com/s/os3kdefqfs7c4lh/Splice_ICGS_example.pdf?dl=0)
+Welcome to the oncosplice wiki!![](https://www.dropbox.com/s/cqqipmlw3xuu5n4/MotifAnalysis4.png?dl=0)
