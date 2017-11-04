@@ -5,9 +5,9 @@ Output: Depleted PsiFile, Depleted Event Annotation
 
 Modules called within CompleteWorkflow
 1)	Running splice- ICGS
-	RNASeq.singleCellRNASeqWorkflow()
-                Input: species, platform, PsiFile, expression_threshold, rpkm_threshold, parameters
-		Output: List of links to all the output files generated 
+	a.RNASeq.singleCellRNASeqWorkflow()
+                i.Input: species, platform, PsiFile, expression_threshold, rpkm_threshold, parameters
+		ii.Output: List of links to all the output files generated 
 2)	Running Block Identification
         RNASeq_blockIdentification.correlateClusteredGenesParameters()
                 Input: Guidefile (Guide3 splice-ICGS file), rho_cutoff, hits_cutoff, hits_to_report, ReDefinedClusterBlocks 
