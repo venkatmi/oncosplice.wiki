@@ -1,10 +1,5 @@
 
-
-
-
-Function calls for the workflow
-
-Main function: CompleteWorkflow()
+Main function: CompleteWorkflow()  
 Input: PsiFile, EventAnnotation file, iteration
 Output: Depleted PsiFile, Depleted Event Annotation
 
