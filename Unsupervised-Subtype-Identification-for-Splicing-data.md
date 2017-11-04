@@ -1,3 +1,5 @@
+![Splice-ICGS](images/SpliceICGS.png)
+
 A novel approach to identify sample subtypes based on splicing data. Using known and novel machine learning techniques, the pipeline identifies distinct sample subtypes using the splicing PSI values. The three techniques used are:  
 
 **Splice-ICGS**: Identify splicing events (features) that represent dynamic expression patterns.  
