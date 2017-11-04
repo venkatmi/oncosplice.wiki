@@ -1,18 +1,12 @@
 
 Main function: CompleteWorkflow()  
-
-Input: PsiFile, EventAnnotation file, iteration
-
+Input: PsiFile, EventAnnotation file, iteration  
 Output: Depleted PsiFile, Depleted Event Annotation
 
-Modules called within CompleteWorkflow
-1)	Running splice- ICGS
-
-	a.RNASeq.singleCellRNASeqWorkflow()
-
-                i.Input: species, platform, PsiFile, expression_threshold, rpkm_threshold, parameters
-
-		ii.Output: List of links to all the output files generated 
+Modules called within CompleteWorkflow  
+1)Running splice- ICGSa.RNASeq.singleCellRNASeqWorkflow()  
+i.Input: species, platform, PsiFile, expression_threshold, rpkm_threshold, parameters  
+ii.Output: List of links to all the output files generated 
 
 2)	Running Block Identification
         RNASeq_blockIdentification.correlateClusteredGenesParameters()
