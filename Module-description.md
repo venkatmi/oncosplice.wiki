@@ -1,19 +1,19 @@
 
 Main function: CompleteWorkflow()  
-  Input: PsiFile, EventAnnotation file, iteration  
-  Output: Depleted PsiFile, Depleted Event Annotation
+    Input: PsiFile, EventAnnotation file, iteration  
+    Output: Depleted PsiFile, Depleted Event Annotation
 
 Modules called within CompleteWorkflow  
 1)Running splice- ICGS  
-  a.RNASeq.singleCellRNASeqWorkflow()  
-    i.Input: species, platform, PsiFile, expression_threshold, rpkm_threshold, parameters  
-    ii.Output: List of links to all the output files generated 
+    a.RNASeq.singleCellRNASeqWorkflow()  
+       i.Input: species, platform, PsiFile, expression_threshold, rpkm_threshold, parameters  
+       ii.Output: List of links to all the output files generated 
 
-2)	Running Block Identification
-        RNASeq_blockIdentification.correlateClusteredGenesParameters()
-                Input: Guidefile (Guide3 splice-ICGS file), rho_cutoff, hits_cutoff, hits_to_report, ReDefinedClusterBlocks 
-                , filter
-                Output: BlockID File
+2)Running Block Identification  
+    b.RNASeq_blockIdentification.correlateClusteredGenesParameters()
+      i.Input: Guidefile (Guide3 splice-ICGS file), rho_cutoff, hits_cutoff, hits_to_report, ReDefinedClusterBlocks 
+                ,filter
+      ii.Output: BlockID File
 3)	Filtering the Psi File for Guide 3 events
 NMF_Analysis.FilterFile()
 Input: Guide3 file, BlockID File , PsiFile
