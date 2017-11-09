@@ -1,5 +1,6 @@
+The OncoSplice pipeline components in the source code are detailed below. 
 
-1. Main module:  
+1. OncoSplice Main module:  
    1. CompleteWorkflow()   
       1. Input: EventAnnotation file, iteration  
       2. Output: Depleted PSIfile, Depleted Event Annotation
