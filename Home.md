@@ -23,7 +23,7 @@ python MetaSpliceCompleteWorkflow.py —-EventAnnotation Hs_RNASeq_top_alt_junct
 Before running this workflow, you will need to install the appropriate species RNA-Seq database using the associated command-line:
 
 ```javascript
-python AltAnalyze.py --species Hs --platform RNASeq --update Official version EnsMart72
+python AltAnalyze.py --species Hs --platform RNASeq --update Official --version EnsMart72
 ```
 
  # Generating the input files #
