@@ -10,9 +10,9 @@
 Round1 splice-ICGS Guide1 results  
 ![Round1-Guide1.png](https://github.com/venkatmi/oncosplice/wiki/images/round1-Guide1.png)
 Round1 splice-ICGS Guide2 results  
-
+![Round1-Guide2.png](https://github.com/venkatmi/oncosplice/wiki/images/round2-Guide2.png)
 Round1 splice-ICGS Guide3 results  
-
+![Round1-Guide3.png](https://github.com/venkatmi/oncosplice/wiki/images/round3-Guide3.png)
 Round1 NMF subtype identification (subtypes ordered in increasing order of the number of samples per subtype)  
 
 Round1 SVM subtype identification (subtypes ordered in increasing order of the number of samples per subtype)
