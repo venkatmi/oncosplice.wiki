@@ -1,25 +1,25 @@
 The OncoSplice unsupervised pipeline components in the source code are detailed below. 
 
-**Input**: EventAnnotation, rho, strategy, seq, filter, mode, Mutationref
+  **Input**: EventAnnotation, rho, strategy, seq, filter, mode, Mutationref
 
-**EventAnnotation**: Input file
+  **EventAnnotation**: Input file
 
-**rho**: Correlation cutoff for splice-ICGS (default:0.4)
+  **rho**: Correlation cutoff for splice-ICGS (default:0.4)
 
-**strategy**: Consider all samples with overlapping subtypes(conservative) or limit(stringent) (default: stringent)
+  **strategy**: Consider all samples with overlapping subtypes(conservative) or limit(stringent) (default: stringent)
 
-**filter**: Remove splicing events with 75% missing values (default:Stringent)
+  **filter**: Remove splicing events with 75% missing values (default:Stringent)
 
-**mode**: iterative or single run (default:iterative)
+  **mode**: iterative or single run (default:iterative)
 
-**Mutationref**: Mutation reference file
+  **Mutationref**: Mutation reference file
   
 1. OncoSplice Main module:  
    1. CompleteWorkflow()   
       1. Input: EventAnnotation file, iteration  
       2. Output: Depleted PSIfile, Depleted Event Annotation
 
-Modules called within CompleteWorkflow  
+### Modules called within CompleteWorkflow  
 1) Running splice- ICGS  
    1. RNASeq.singleCellRNASeqWorkflow()  
       1. Input: species, platform, PSIfile, expression_threshold, rpkm_threshold, parameters  
