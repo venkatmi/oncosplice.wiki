@@ -4,32 +4,19 @@ Unsupervised Detection of Splicing Subtypes from RNA-Seq
 
 ![workflow](https://github.com/venkatmi/oncosplice/wiki/images/workflow.png)
 
-Oncosplice is an automated pipeline to identify RNA-Seq sample subtypes in an unsupervised manner from splicing quantification data. Oncosplice is currently dependent on input files from AltAnalyze using the recently developed MultiPath-PSI algorithm. 
+A pipeline to identify splicing dysregulation using RNA-Seq data. The pipeline consists of four major aspects:
 
- # Dependencies # 
+1. **MultiPath-PSI**: A novel splicing detection algorithm that outperforms all other tested approaches.
+2. **splice-ICGS**: A novel and accurate unsupervised splicing-subtype detection algorithm.
+3. **Bridger**: Integrated de novo splicing subtypes with variant and fusion detected subtypes (GATK, FusionCatcher, STAR).
+4. **RBP-Finder**: Identification of high probability splicing regulators through integrated motif, CLIP-Seq and gene expression analyses.
 
-  * Python 2.7
-  * numpy
-  * scipy
-  * matplotlib
-  * R 3.0 or greater
+### Navigation ### 
 
- # How to run the workflow # 
+Click [here](https://github.com/venkatmi/oncosplice/wiki/Feature-Selection-and-Sample-Subtype-Classification) for more information on the computational pipeline and algorithms used in Oncosplice. 
 
-```javascript
-python Oncosplice.py --EventAnnotation "Hs_RNASeq_top_alt_junctions-PSI_EventAnnotation.txt"
-```
+Click [here](https://github.com/venkatmi/oncosplice/wiki/Demo-Example-with-scripts) for detailed description on how to run the entire OncoSplice on the demo files.
 
-Before running this workflow, you will need to install the appropriate species RNA-Seq database using the associated command-line:
+Click [here](https://github.com/venkatmi/oncosplice/wiki/Input-Output-Folder-Structure) for detailed information on the output files and folders generated from OncoSplice.
 
-```javascript
-python AltAnalyze.py --species Hs --platform RNASeq --update Official --version EnsMart72
-```
-
- # Generating the input files #
-
-The input to this workflow can be obtained through AltAnalyze version 2.1.0 or greater (http://www.altanalyze.org) using the default analysis workflow described [here](http://altanalyze.readthedocs.io/en/latest/Algorithms/#multipath-psi-splicing-algorithm). The option to run the Oncosplice pipeline directly from RNA-Seq aligned BAM files will be added in the release version of this pipeline. If using the AltAnalyze GUI, users can enter the path where their RNA-Seq BAMs are stored and run the tool with default parameters. If the using the command-line version AltAnalyze, see the BAM file analysis instructions [here](https://github.com/nsalomonis/altanalyze/wiki/CommandLineMode). For AltAnalyze, at least two groups need to specified (can be random - won’t impact OncoSplice results). The input PSI results file can be found in the folder *YourExpDirectory*/AltResults/AlternateOutput with the name “Hs_RNASeq_top_alt_junctions-PSI_EventAnnotation.txt” in the folder.
-
- # Additional Information # 
-
-See our [wiki](https://github.com/venkatmi/oncosplice/wiki) pages for additional details on the pipeline algorithms and available functions.
+Click [here](https://github.com/venkatmi/oncosplice/wiki/OncoSplice-Software-Functions-Description) for information on additional input parameters, python scripts and modules used by OncoSplice. 
