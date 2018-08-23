@@ -64,9 +64,9 @@ _Example script:_
 
 `python SpliceEnricher.py --PSI path/oncosplice/demo/Hs_RNASeq_top_alt_junctions-PSI_EventAnnotation.txt  --geneExp path/oncosplice/demo/GeneExpressionexample.txt  --geneList path/oncosplice/demo/SFlistexample.txt --o Tophot_0.4_all --rho 0.4`
 
-### Running RBPFinder
+### Running RBP-Finder
 
-**Running RBP Finder to merge results from Clipseq, Homer denovo and known Cisbp results and gene expression to perform logistic regression to identify RBP regulators.**
+**Running RBP-Finder to merge results from Clipseq, Homer denovo and known Cisbp results and gene expression to perform logistic regression to identify RBP regulators.**
 
 **Exons_MotifAnalyses** (required for Bridger): Example folder containing Clipseq results and CISBP results (HOMER) for two example splicing signatures (SRSF2-P95 and HNRNPK)  
 
