@@ -2,9 +2,9 @@
 
 A novel approach to identify sample subtypes based on splicing data. Using known and novel machine learning techniques, the pipeline identifies distinct sample subtypes using the splicing PSI values. The three techniques used are:  
 
-**Splice-ICGS**: Identify splicing events (features) that represent dynamic expression patterns.  
+**Splice-ICGS**: Identify splicing events (features) that represent dynamic splicing patterns.  
 
-**Sparse-NMF**: Using Non-Negative Matrix Factorization to identify discrete and overlapping sample clusters associated with distinct splicing patterns.  
+**Sparse-NMF**: Using  Sparse Non-Negative Matrix Factorization to identify discrete and overlapping sample clusters associated with distinct splicing patterns.  
 
 **Linear SVM**: To refine splicing patient subtype associations in the query and other test datasets. 
 
