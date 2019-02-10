@@ -77,3 +77,16 @@ _Example script:_
 _Example script:_
 
 `python path/oncosplice/scripts/Bridger.py --motifAnalysisdir path/oncosplice/demo/Exons_MotifAnalyses --GEadjpdir path/oncosplice/demo/GE_differential --SFlist path/oncosplice/demo/SplicingFactor.txt`
+
+**Resultant files**
+
+1) Motifresults_zscores.txt: Provides the z-score normalized scores for cisbp results, clipSeq and gene expression for every splicing factor the considered splice-ICGS signatures.
+
+** Logistic Regression Model
+
+Identify the signatures to train on. Filter the Motifresults_zscores for all the entries associated with the training signatures. Include an additional column "Outcome" and assign "1s" where there is a match between the splicing factor column and signature column (For eg: Suppose we consider the HNRNPK signature for training and we have calculated the zscores for the HNRNPK splicing factor, we assign outcome =1 for that specific row and assign 0 for all the remaining splicing factors considered for the same signature)
+`Motifresults_zscores <- read.delim("~/oncosplice_1/demo/MotifResults/Motifresults_zscores.txt")`
+glm.fit <- glm(Outcome ~ Cisbp_zscore + Clipseq_Zcore + GE_Score, data = Motifresults_zscores, family = binomial)
+summary(glm.fit)`
+ 
+Identify the coefficients for the three zscore variables and calculate the cummulative value for the splicing factor by multiplying the zcore value with the appropriate coefficient. Sort the resultant cummulative score in descending order to identify the top hit!!!
