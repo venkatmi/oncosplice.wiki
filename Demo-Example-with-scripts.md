@@ -121,10 +121,12 @@ Sort the resultant cummulative score in descending order per signature to identi
 
 _Example script:_
 
-Running Binary classification
+Running binary classification 
+ 
 `python path/oncosplice/scripts/Classification_SVM.py --Training path/oncosplice/demo/SupervisedAnalyses/Train.txt --Test path/oncosplice/demo/SupervisedAnalyses/Test.txt --group path/oncosplice/demo/SupervisedAnalyses/Binary/groups.splice.txt --diffevents path/oncosplice/demo/SupervisedAnalyses/Binary/Events-dPSI_0.0_rawp --normalize False --Multigroup False`
 
-Running multigroup classification
+Running multigroup classification  
+
 `python path/oncosplice/scripts/Classification_SVM.py --Training path/oncosplice/demo/SupervisedAnalyses/Train.txt --Test path/oncosplice/demo/SupervisedAnalyses/Test.txt --group path/oncosplice/demo/SupervisedAnalyses/Multigroup/BinarizedOutput.txt --diffevents path/oncosplice/demo/SupervisedAnalyses/Multigroup/Events-dPSI_0.0_rawp --normalize False --Multigroup True`
 
 
