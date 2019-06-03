@@ -119,5 +119,12 @@ Sort the resultant cummulative score in descending order per signature to identi
 6) adjp: Boolean that specifies whether to consider adjusted or raw p-value for selecting the most differential splicing events.  (True/False with default: False)
 7) normalize: Boolean that specifies whether to perform median normalization for both the training and test data before generating the training models. (True/False with default: False)
 
+_Example script:_
+
+Running Binary classification
+`python path/oncosplice/scripts/Classification_SVM.py --Training path/oncosplice/demo/SupervisedAnalyses/Train.txt --Test path/oncosplice/demo/SupervisedAnalyses/Test.txt --group path/oncosplice/demo/SupervisedAnalyses/Binary/groups.splice.txt --diffevents path/oncosplice/demo/SupervisedAnalyses/Binary/Events-dPSI_0.0_rawp --normalize False --Multigroup False`
+
+Running multigroup classification
+`python path/oncosplice/scripts/Classification_SVM.py --Training path/oncosplice/demo/SupervisedAnalyses/Train.txt --Test path/oncosplice/demo/SupervisedAnalyses/Test.txt --group path/oncosplice/demo/SupervisedAnalyses/Multigroup/BinarizedOutput.txt --diffevents path/oncosplice/demo/SupervisedAnalyses/Multigroup/Events-dPSI_0.0_rawp --normalize False --Multigroup True`
 
 
