@@ -4,7 +4,7 @@ The OncoSplice unsupervised pipeline components in the source code are detailed 
 
   **EventAnnotation**: Input file
 
-  **rho**: Correlation cutoff for splice-ICGS (default:0.4)
+  **rho**: Correlation cutoff for splice-ICGS (default:0.3)
 
   **strategy**: Consider all samples with overlapping subtypes(conservative) or limit(stringent) (default: stringent)
 
