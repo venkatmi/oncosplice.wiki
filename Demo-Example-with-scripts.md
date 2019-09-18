@@ -40,7 +40,7 @@ Round1 SVM subtype identification (subtypes ordered in increasing order of the n
 
 **Mutation.txt**: An example mutation file which contains variant calls from GATK, fusion catcher and AltAnalyze snp calls. These files can be provided in two formats. 
 
-  1) If the number of mutations calls is < 2, if is recommended to provide the mutation file in a three column format (please see Mutation2.txt in the demo folder). The first column is the sample name, second and third can specify the variant associated with the sample.
+  1) If the number of mutations calls is < 2, if is recommended to provide the mutation file in a three column format (please see Mutation2.txt in the demo folder). The first column is the sample name, second and third can specify the variant associated with the sample. The second and third could both represent the variant name or the second column could be an enumeration for the variant call and the third column could be the variant name (similar to the AltAnalyze groups file). 
   2) If the number of mutation calls is > 2, a binary matrix (see Mutation.txt for format in the demo folder) or the three column format can be used. In the binary matrix format, the columns are the samples and the rows are the variant calls. Samples with specific variants are assigned 1 and the remaining 0.
 
 _Example script:_  
