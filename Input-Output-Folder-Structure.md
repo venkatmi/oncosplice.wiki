@@ -16,9 +16,11 @@
   
   **SVMOutputs**: Contains the results from SVM subtype identification for each round and the combined subtypes of all rounds   
 
+  _MergedResult.txt_ file which contains the sample cluster assignment combined across multiple rounds.
+
   _MutationEnrichment_: if MutationAnnotation input is provided, contains the enrichment of the mutations for the subtypes identified       
   
   **Results**: Contains the consolidated subtypes visualized in an orderly manner based on the number of samples per subtype. Annotations are provided for the subtypes based on the mutation enrichment if a MutationAnnotation is provided.
 
   
-   _MergedResult.txt_ file which contains the sample cluster assignment combined across multiple rounds.  
+     
