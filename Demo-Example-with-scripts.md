@@ -35,6 +35,12 @@ Round1 NMF subtype identification (subtypes ordered in increasing order of the n
 Round1 SVM subtype identification (subtypes ordered in increasing order of the number of samples per subtype)
   ![Round1-SVM.png](https://github.com/venkatmi/oncosplice/wiki/images/round1-SVM.png)  
 
+The Resultant sample cluster assignment file (MergedResult.txt) can be found in the below path:
+
+_fullpath*/oncosplice/demo/SVMOutputs/MergedResult.txt_
+
+For additional details on input-output structure, see [https://github.com/venkatmi/oncosplice/wiki/Input-Output-Folder-Structure](https://github.com/venkatmi/oncosplice/wiki/Input-Output-Folder-Structure)
+
 ### Running Mutation Enrichment
 **Running the oncosplice pipeline on the a demo event annotation file and with a mutation file for identifying subtypes enriched in known mutations**
 
