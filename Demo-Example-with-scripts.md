@@ -38,7 +38,10 @@ Round1 SVM subtype identification (subtypes ordered in increasing order of the n
 ### Running Mutation Enrichment
 **Running the oncosplice pipeline on the a demo event annotation file and with a mutation file for identifying subtypes enriched in known mutations**
 
-**Mutation.txt**: An example mutation file which contains variant calls from GATK, fusion catcher and AltAnalyze snp calls.
+**Mutation.txt**: An example mutation file which contains variant calls from GATK, fusion catcher and AltAnalyze snp calls. These files can be provided in two formats. 
+
+  1) If the number of mutations calls is < 2, if is recommended to provide the mutation file in a three column format (please see Mutation2.txt in the demo folder). The first column is the sample name, second and third can specify the variant associated with the sample.
+  2) If the number of mutation calls is > 2, a binary matrix (see Mutation.txt for format in the demo folder) or the three column format can be used. In the binary matrix format, the columns are the samples and the rows are the variant calls. Samples with specific variants are assigned 1 and the remaining 0.
 
 _Example script:_  
 
@@ -51,6 +54,11 @@ subtypes ordered in increasing order of the number of samples per subtype
 
 subtypes ordered in Decreasing order of the number of samples per subtype
 ![Consolidated Decreasing.png](https://github.com/venkatmi/oncosplice/wiki/images/Consolidated-Decreasing.png)
+
+Mutation Enrichment can also be performed after Oncosplice completes by setting the "Assoc" parameter to false.
+
+`python path/oncosplice/scripts/OncoSplice.py --EventAnnotation path/oncosplice/demo/Hs_RNASeq_top_alt_junctions-PSI_EventAnnotation.txt --Mutationref path/oncosplice/Mutation.txt --Assoc False` 
+
 
 ### Splice Enricher
 **Running Splice enricher to identify correlated splicing events to specific splicing factors based on their gene expression**
