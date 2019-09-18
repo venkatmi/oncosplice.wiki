@@ -18,5 +18,7 @@
 
   _MutationEnrichment_: if MutationAnnotation input is provided, contains the enrichment of the mutations for the subtypes identified       
   
-  **Results**: Contains the consolidated subtypes visualized in an orderly manner based on the number of samples per subtype. Annotations are provided for the subtypes based on the mutation enrichment if a MutationAnnotation is provided.  
+  **Results**: Contains the consolidated subtypes visualized in an orderly manner based on the number of samples per subtype. Annotations are provided for the subtypes based on the mutation enrichment if a MutationAnnotation is provided.
+
+  
    _MergedResults.txt_ file which contains the sample cluster assignment combined across multiple rounds.  
