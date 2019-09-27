@@ -14,9 +14,10 @@ Below demo files are provided under demo folder in the oncosplice github reposit
 
 _Example script:_
 
-`python path/oncosplice/scripts/OncoSplice.py --EventAnnotation fullpath*/oncosplice/demo/Hs_RNASeq_top_alt_junctions-PSI_EventAnnotation.txt --rho 0.4`
+`python path/oncosplice/scripts/OncoSplice.py --EventAnnotation fullpath*/oncosplice/demo/Hs_RNASeq_top_alt_junctions-PSI_EventAnnotation.txt --rho 0.4 --Assoc True`
 
 *fullpath: please provide the full path for the filename to avoid errors  
+*Assoc is set to false only when mutation enrichment analyses is performed exclusively
 
 **Expected Outputs from Oncosplice**  
 
